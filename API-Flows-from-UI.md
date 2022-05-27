@@ -102,3 +102,28 @@ routing_profile	"walking_standard"
 scenario_id	231
 speed	5
 ```
+
+# location planning
+## When we select the local accessability checkbox under Heat map tab
+
+GET: `/api/v1/heatmap/local-accessibility?heatmap_type=heatmap_local_accessibility&heatmap_configuration={"bike_sharing":{"sensitivity":300000,"weight":1}}&modus=default&scenario_id=231&return_type=db_geobuf`
+
+## When we select Point of interest (Draw scenario > Select Layer)
+GET: `/api/v1/scenarios/231/poi_modified/features?return_type=geojson`
+
+## When click OK while adding a POI
+POST: `/api/v1/scenarios/231/poi_modified/features`
+
+
+Data:
+```
+features	[…]
+0	{…}
+category	"bike_sharing"
+edit_type	"n"
+geom	"POINT(11.669595394847972 48.10680923155553)"
+name	"New Bike Sharing"
+uid	null
+```
+
+GET: `/api/v1/heatmap/local-accessibility?heatmap_type=heatmap_local_accessibility&heatmap_configuration={"bike_sharing":{"sensitivity":300000,"weight":1}}&modus=default&scenario_id=231&return_type=db_geobuf`
