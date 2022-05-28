@@ -127,3 +127,13 @@ uid	null
 ```
 
 GET: `/api/v1/heatmap/local-accessibility?heatmap_type=heatmap_local_accessibility&heatmap_configuration={"bike_sharing":{"sensitivity":300000,"weight":1}}&modus=default&scenario_id=231&return_type=db_geobuf`
+
+# Other usages
+## Heatmap for population density
+GET: `/api/v1/heatmap/population?modus=default&return_type=db_geobuf`
+
+## Heatmap for accessability and population density
+GET: `/api/v1/heatmap/local-accessibility?heatmap_type=heatmap_accessibility_population&heatmap_configuration={"restaurant":{"sensitivity":300000,"weight":1}}&modus=default&return_type=db_geobuf`
+
+## Heatmap for connectivity
+GET: `/api/v1/heatmap/connectivity?return_type=db_geobuf`
